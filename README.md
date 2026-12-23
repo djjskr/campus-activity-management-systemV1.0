@@ -1,5 +1,7 @@
 # 校园活动报名与管理系统 V1.0
 
+GitHub 仓库：<https://github.com/djjskr/campus-activity-management-systemV1.0>
+
 一个面向高校学生、活动组织者和系统管理员的校园活动报名与管理系统。项目采用前后端分离的 B/S 架构，实现活动发布、在线报名与审核、签到码/二维码签到、通知公告、个人中心、数据统计、文件导出和后台管理等功能。
 
 ## 一、技术栈
@@ -66,6 +68,8 @@
 ├── scripts/
 │   ├── start-demo.cmd                一键启动脚本（Windows）
 │   ├── start-demo.ps1
+│   ├── start-docker.cmd              Docker Compose 一键启动
+│   ├── start-docker.ps1
 │   └── build.ps1                     前端构建 + 后端打包脚本
 ├── docs/                             过程文档
 ├── docker-compose.yml
@@ -166,7 +170,9 @@ scripts\build.ps1
 docker compose up --build -d
 ```
 
-访问 <http://localhost:8088>。当前开发电脑没有安装 Docker，容器编排文件已提供，但尚未在本机执行容器级验证；本地 Windows 便携环境运行已实际验证。学校验收建议优先使用本地单端口方式。
+访问 <http://localhost:8088>。已在本机 Windows 10 + Docker Desktop 4.103.0 上完成容器构建和启动验证；本地 Windows 便携环境方式同时保留可用。
+
+Windows 下也可以双击 `scripts\start-docker.cmd`，脚本会检查 Docker Engine、执行 `docker compose up --build -d` 并打开浏览器。首次构建需要能访问 Docker Hub；如果网络受限，请先配置 Docker 镜像加速或网络代理。
 
 ## 七、接口与安全说明
 
@@ -184,6 +190,7 @@ docker compose up --build -d
 - Maven 编译与打包；
 - Vite 生产构建；
 - MySQL 8.4.13.1 建表和初始化；
+- Docker Compose 构建并启动 MySQL、后端、前端三个容器，访问 http://localhost:8088 验证；
 - 后端启动和接口回归；
 - Playwright 驱动的浏览器冒烟测试；
 - 登录、活动详情、报名、重新报名、组织者申请、二维码签到、封面、新增活动、Excel 导出、管理员审批、分类管理、用户启停、公告发布/下架等操作流程验证。
