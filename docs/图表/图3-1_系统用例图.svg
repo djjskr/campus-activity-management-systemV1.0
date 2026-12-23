@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2520" height="1940" viewBox="0 0 2520 1940">
+
+<defs>
+  <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+    <path d="M0,0 L12,6 L0,12 z" fill="#64748B"/>
+  </marker>
+  <marker id="arrowRed" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+    <path d="M0,0 L12,6 L0,12 z" fill="#DC2626"/>
+  </marker>
+</defs>
+
+<rect width="2520" height="1940" fill="#FFFFFF"/>
+<rect x="260" y="120" width="1960" height="1740" rx="42" fill="#FCFEFF" stroke="#94A3B8" stroke-width="3"/>
+<text x="1240" y="180" font-family="Microsoft YaHei" font-size="44" font-weight="bold" fill="#475569" text-anchor="middle" >校园活动报名与管理系统 V1.0</text>
+<rect x="320" y="225" width="900" height="1180" rx="26" fill="#F5F9FF" stroke="#DBEAFE" stroke-width="2"/>
+<rect x="1265" y="225" width="885" height="800" rx="26" fill="#F0FDF4" stroke="#DCFCE7" stroke-width="2"/>
+<rect x="1265" y="1040" width="885" height="800" rx="26" fill="#FFF7ED" stroke="#FFEDD5" stroke-width="2"/>
+<text x="360" y="270" font-family="Microsoft YaHei" font-size="32" font-weight="bold" fill="#1D4ED8" text-anchor="start" >学生用例</text>
+<text x="1310" y="270" font-family="Microsoft YaHei" font-size="32" font-weight="bold" fill="#047857" text-anchor="start" >活动组织者用例</text>
+<text x="1310" y="1090" font-family="Microsoft YaHei" font-size="32" font-weight="bold" fill="#C2410C" text-anchor="start" >管理员用例</text>
+<line x1="180" y1="754" x2="390" y2="380" stroke="#64748B" stroke-width="3" stroke-linecap="round"/>
+<line x1="180" y1="754" x2="390" y2="520" stroke="#64748B" stroke-width="3" stroke-linecap="round"/>
+<line x1="180" y1="754" x2="390" y2="660" stroke="#64748B" stroke-width="3" stroke-linecap="round"/>
+<line x1="180" y1="754" x2="390" y2="800" stroke="#64748B" stroke-width="3" stroke-linecap="round"/>
+<line x1="180" y1="754" x2="390" y2="940" stroke="#64748B" stroke-width="3" stroke-linecap="round"/>
+<line x1="180" y1="754" x2="390" y2="1080" stroke="#64748B" stroke-width="3" stroke-linecap="round"/>
+<line x1="2320" y1="594" x2="2080" y2="380" stroke="#64748B" stroke-width="3" stroke-linecap="round"/>
+<line x1="2320" y1="594" x2="2080" y2="515" stroke="#64748B" stroke-width="3" stroke-linecap="round"/>
+<line x1="2320" y1="594" x2="2080" y2="650" stroke="#64748B" stroke-width="3" stroke-linecap="round"/>
+<line x1="2320" y1="594" x2="2080" y2="785" stroke="#64748B" stroke-width="3" stroke-linecap="round"/>
+<line x1="2320" y1="594" x2="2080" y2="920" stroke="#64748B" stroke-width="3" stroke-linecap="round"/>
+<line x1="2320" y1="1354" x2="2080" y2="1150" stroke="#64748B" stroke-width="3" stroke-linecap="round"/>
+<line x1="2320" y1="1354" x2="2080" y2="1275" stroke="#64748B" stroke-width="3" stroke-linecap="round"/>
+<line x1="2320" y1="1354" x2="2080" y2="1400" stroke="#64748B" stroke-width="3" stroke-linecap="round"/>
+<line x1="2320" y1="1354" x2="2080" y2="1525" stroke="#64748B" stroke-width="3" stroke-linecap="round"/>
+<line x1="2320" y1="1354" x2="2080" y2="1650" stroke="#64748B" stroke-width="3" stroke-linecap="round"/>
+<line x1="2320" y1="1354" x2="2080" y2="1775" stroke="#64748B" stroke-width="3" stroke-linecap="round"/>
+<ellipse cx="770" cy="380" rx="380" ry="53" fill="#FFFFFF" stroke="#3B82F6" stroke-width="4"/>
+<text x="770" y="356" font-family="Microsoft YaHei" font-size="24" font-weight="bold" fill="#3B82F6" text-anchor="middle" >UC-01</text>
+<text x="770" y="404" font-family="Microsoft YaHei" font-size="42" font-weight="normal" fill="#0F172A" text-anchor="middle" >注册/登录与个人信息</text>
+<ellipse cx="770" cy="520" rx="380" ry="53" fill="#FFFFFF" stroke="#3B82F6" stroke-width="4"/>
+<text x="770" y="496" font-family="Microsoft YaHei" font-size="24" font-weight="bold" fill="#3B82F6" text-anchor="middle" >UC-02</text>
+<text x="770" y="544" font-family="Microsoft YaHei" font-size="42" font-weight="normal" fill="#0F172A" text-anchor="middle" >浏览与收藏活动</text>
+<ellipse cx="770" cy="660" rx="380" ry="53" fill="#FFFFFF" stroke="#3B82F6" stroke-width="4"/>
+<text x="770" y="636" font-family="Microsoft YaHei" font-size="24" font-weight="bold" fill="#3B82F6" text-anchor="middle" >UC-03</text>
+<text x="770" y="684" font-family="Microsoft YaHei" font-size="42" font-weight="normal" fill="#0F172A" text-anchor="middle" >在线报名/取消报名</text>
+<ellipse cx="770" cy="800" rx="380" ry="53" fill="#FFFFFF" stroke="#3B82F6" stroke-width="4"/>
+<text x="770" y="776" font-family="Microsoft YaHei" font-size="24" font-weight="bold" fill="#3B82F6" text-anchor="middle" >UC-04</text>
+<text x="770" y="824" font-family="Microsoft YaHei" font-size="42" font-weight="normal" fill="#0F172A" text-anchor="middle" >活动签到</text>
+<ellipse cx="770" cy="940" rx="380" ry="53" fill="#FFFFFF" stroke="#3B82F6" stroke-width="4"/>
+<text x="770" y="916" font-family="Microsoft YaHei" font-size="24" font-weight="bold" fill="#3B82F6" text-anchor="middle" >UC-05</text>
+<text x="770" y="964" font-family="Microsoft YaHei" font-size="42" font-weight="normal" fill="#0F172A" text-anchor="middle" >查看我的报名与通知</text>
+<ellipse cx="770" cy="1080" rx="380" ry="53" fill="#FFFFFF" stroke="#3B82F6" stroke-width="4"/>
+<text x="770" y="1056" font-family="Microsoft YaHei" font-size="24" font-weight="bold" fill="#3B82F6" text-anchor="middle" >UC-06</text>
+<text x="770" y="1104" font-family="Microsoft YaHei" font-size="42" font-weight="normal" fill="#0F172A" text-anchor="middle" >申请成为组织者</text>
+<ellipse cx="1715" cy="380" rx="380" ry="53" fill="#FFFFFF" stroke="#10B981" stroke-width="4"/>
+<text x="1715" y="356" font-family="Microsoft YaHei" font-size="24" font-weight="bold" fill="#10B981" text-anchor="middle" >UC-07</text>
+<text x="1715" y="404" font-family="Microsoft YaHei" font-size="42" font-weight="normal" fill="#0F172A" text-anchor="middle" >发布/编辑/取消活动</text>
+<ellipse cx="1715" cy="515" rx="380" ry="53" fill="#FFFFFF" stroke="#10B981" stroke-width="4"/>
+<text x="1715" y="491" font-family="Microsoft YaHei" font-size="24" font-weight="bold" fill="#10B981" text-anchor="middle" >UC-08</text>
+<text x="1715" y="539" font-family="Microsoft YaHei" font-size="42" font-weight="normal" fill="#0F172A" text-anchor="middle" >审核报名</text>
+<ellipse cx="1715" cy="650" rx="380" ry="53" fill="#FFFFFF" stroke="#10B981" stroke-width="4"/>
+<text x="1715" y="626" font-family="Microsoft YaHei" font-size="24" font-weight="bold" fill="#10B981" text-anchor="middle" >UC-09</text>
+<text x="1715" y="674" font-family="Microsoft YaHei" font-size="42" font-weight="normal" fill="#0F172A" text-anchor="middle" >管理签到</text>
+<ellipse cx="1715" cy="785" rx="380" ry="53" fill="#FFFFFF" stroke="#10B981" stroke-width="4"/>
+<text x="1715" y="761" font-family="Microsoft YaHei" font-size="24" font-weight="bold" fill="#10B981" text-anchor="middle" >UC-10</text>
+<text x="1715" y="809" font-family="Microsoft YaHei" font-size="42" font-weight="normal" fill="#0F172A" text-anchor="middle" >发送活动提醒</text>
+<ellipse cx="1715" cy="920" rx="380" ry="53" fill="#FFFFFF" stroke="#10B981" stroke-width="4"/>
+<text x="1715" y="896" font-family="Microsoft YaHei" font-size="24" font-weight="bold" fill="#10B981" text-anchor="middle" >UC-11</text>
+<text x="1715" y="944" font-family="Microsoft YaHei" font-size="42" font-weight="normal" fill="#0F172A" text-anchor="middle" >查看本组织统计与导出名单</text>
+<ellipse cx="1715" cy="1150" rx="380" ry="53" fill="#FFFFFF" stroke="#F59E0B" stroke-width="4"/>
+<text x="1715" y="1126" font-family="Microsoft YaHei" font-size="24" font-weight="bold" fill="#F59E0B" text-anchor="middle" >UC-12</text>
+<text x="1715" y="1174" font-family="Microsoft YaHei" font-size="42" font-weight="normal" fill="#0F172A" text-anchor="middle" >审批组织者申请</text>
+<ellipse cx="1715" cy="1275" rx="380" ry="53" fill="#FFFFFF" stroke="#F59E0B" stroke-width="4"/>
+<text x="1715" y="1251" font-family="Microsoft YaHei" font-size="24" font-weight="bold" fill="#F59E0B" text-anchor="middle" >UC-13</text>
+<text x="1715" y="1299" font-family="Microsoft YaHei" font-size="42" font-weight="normal" fill="#0F172A" text-anchor="middle" >管理活动分类</text>
+<ellipse cx="1715" cy="1400" rx="380" ry="53" fill="#FFFFFF" stroke="#F59E0B" stroke-width="4"/>
+<text x="1715" y="1376" font-family="Microsoft YaHei" font-size="24" font-weight="bold" fill="#F59E0B" text-anchor="middle" >UC-14</text>
+<text x="1715" y="1424" font-family="Microsoft YaHei" font-size="42" font-weight="normal" fill="#0F172A" text-anchor="middle" >管理用户与监管活动</text>
+<ellipse cx="1715" cy="1525" rx="380" ry="53" fill="#FFFFFF" stroke="#F59E0B" stroke-width="4"/>
+<text x="1715" y="1501" font-family="Microsoft YaHei" font-size="24" font-weight="bold" fill="#F59E0B" text-anchor="middle" >UC-15</text>
+<text x="1715" y="1549" font-family="Microsoft YaHei" font-size="42" font-weight="normal" fill="#0F172A" text-anchor="middle" >管理系统公告</text>
+<ellipse cx="1715" cy="1650" rx="380" ry="53" fill="#FFFFFF" stroke="#F59E0B" stroke-width="4"/>
+<text x="1715" y="1626" font-family="Microsoft YaHei" font-size="24" font-weight="bold" fill="#F59E0B" text-anchor="middle" >UC-16</text>
+<text x="1715" y="1674" font-family="Microsoft YaHei" font-size="42" font-weight="normal" fill="#0F172A" text-anchor="middle" >查看全校统计与导出名单</text>
+<ellipse cx="1715" cy="1775" rx="380" ry="53" fill="#FFFFFF" stroke="#F59E0B" stroke-width="4"/>
+<text x="1715" y="1751" font-family="Microsoft YaHei" font-size="24" font-weight="bold" fill="#F59E0B" text-anchor="middle" >UC-17</text>
+<text x="1715" y="1799" font-family="Microsoft YaHei" font-size="42" font-weight="normal" fill="#0F172A" text-anchor="middle" >查看操作日志</text>
+<circle cx="135" cy="702" r="25" fill="#FFFFFF" stroke="#334155" stroke-width="5"/>
+<line x1="135" y1="727" x2="135" y2="785" stroke="#334155" stroke-width="5"/>
+<line x1="88" y1="754" x2="182" y2="754" stroke="#334155" stroke-width="5"/>
+<line x1="135" y1="785" x2="101" y2="846" stroke="#334155" stroke-width="5"/>
+<line x1="135" y1="785" x2="169" y2="846" stroke="#334155" stroke-width="5"/>
+<text x="135" y="892" font-family="Microsoft YaHei" font-size="36" font-weight="bold" fill="#0F172A" text-anchor="middle" >学生</text>
+<circle cx="2365" cy="542" r="25" fill="#FFFFFF" stroke="#334155" stroke-width="5"/>
+<line x1="2365" y1="567" x2="2365" y2="625" stroke="#334155" stroke-width="5"/>
+<line x1="2318" y1="594" x2="2412" y2="594" stroke="#334155" stroke-width="5"/>
+<line x1="2365" y1="625" x2="2331" y2="686" stroke="#334155" stroke-width="5"/>
+<line x1="2365" y1="625" x2="2399" y2="686" stroke="#334155" stroke-width="5"/>
+<text x="2365" y="732" font-family="Microsoft YaHei" font-size="36" font-weight="bold" fill="#0F172A" text-anchor="middle" >活动组织者</text>
+<circle cx="2365" cy="1302" r="25" fill="#FFFFFF" stroke="#334155" stroke-width="5"/>
+<line x1="2365" y1="1327" x2="2365" y2="1385" stroke="#334155" stroke-width="5"/>
+<line x1="2318" y1="1354" x2="2412" y2="1354" stroke="#334155" stroke-width="5"/>
+<line x1="2365" y1="1385" x2="2331" y2="1446" stroke="#334155" stroke-width="5"/>
+<line x1="2365" y1="1385" x2="2399" y2="1446" stroke="#334155" stroke-width="5"/>
+<text x="2365" y="1492" font-family="Microsoft YaHei" font-size="36" font-weight="bold" fill="#0F172A" text-anchor="middle" >管理员</text>
+<rect x="355" y="1195" width="830" height="170" rx="18" fill="#FEFCE8" stroke="#F59E0B" stroke-width="2" stroke-dasharray="10 8"/>
+<text x="385" y="1238" font-family="Microsoft YaHei" font-size="28" font-weight="bold" fill="#92400E" text-anchor="start" >读图说明</text>
+<text x="385" y="1282" font-family="Microsoft YaHei" font-size="26" font-weight="normal" fill="#713F12" text-anchor="start" >所有角色统一通过登录入口进入系统。</text>
+<text x="385" y="1322" font-family="Microsoft YaHei" font-size="26" font-weight="normal" fill="#713F12" text-anchor="start" >活动组织者拥有学生的全部权限，</text>
+<text x="385" y="1360" font-family="Microsoft YaHei" font-size="26" font-weight="normal" fill="#713F12" text-anchor="start" >但不能报名本人创建的活动。</text>
+</svg>

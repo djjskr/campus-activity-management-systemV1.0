@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="840" viewBox="0 0 2000 840">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="2000" height="840" fill="#FFFFFF"/>
+
+<rect x="40" y="28" width="920" height="780" rx="24" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="2"/>
+<text x="500" y="76" font-family="Microsoft YaHei" font-size="28" font-weight="bold" fill="#4F46E5" text-anchor="middle">本地单端口演示（交付推荐）</text>
+<rect x="150" y="120" width="700" height="70" rx="16" fill="#F5F3FF" stroke="#A5B4FC" stroke-width="2"/>
+<text x="500.0" y="163" font-family="Microsoft YaHei" font-size="24" font-weight="bold" fill="#0F172A" text-anchor="middle">浏览器 http://localhost:8090</text>
+<line x1="500" y1="190" x2="500" y2="225" stroke="#94A3B8" stroke-width="4" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="530" y="214" font-family="Microsoft YaHei" font-size="19" font-weight="normal" fill="#64748B" text-anchor="start">HTTP</text>
+<rect x="150" y="235" width="700" height="170" rx="16" fill="#FFFFFF" stroke="#B8A7F7" stroke-width="2"/>
+<text x="500.0" y="279" font-family="Microsoft YaHei" font-size="25" font-weight="bold" fill="#0F172A" text-anchor="middle">Spring Boot 4.0.11（单进程 jar）</text>
+<text x="500.0" y="317" font-family="Microsoft YaHei" font-size="20" font-weight="normal" fill="#64748B" text-anchor="middle">静态页面：Vue dist（/）</text>
+<text x="500.0" y="345" font-family="Microsoft YaHei" font-size="20" font-weight="normal" fill="#64748B" text-anchor="middle">REST API + JWT + 业务逻辑（/api）</text>
+<text x="500.0" y="373" font-family="Microsoft YaHei" font-size="20" font-weight="normal" fill="#64748B" text-anchor="middle">文件访问（/uploads）</text>
+<line x1="330" y1="405" x2="330" y2="470" stroke="#94A3B8" stroke-width="4" stroke-linecap="round" marker-end="url(#arrow)"/>
+<line x1="690" y1="405" x2="690" y2="470" stroke="#94A3B8" stroke-width="4" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="350" y="445" font-family="Microsoft YaHei" font-size="18" font-weight="normal" fill="#64748B" text-anchor="start">JDBC</text>
+<text x="710" y="445" font-family="Microsoft YaHei" font-size="18" font-weight="normal" fill="#64748B" text-anchor="start">文件读写</text>
+<rect x="155" y="480" width="370" height="120" rx="16" fill="#F0FDF9" stroke="#8EDFCB" stroke-width="2"/>
+<text x="340.0" y="523" font-family="Microsoft YaHei" font-size="23" font-weight="bold" fill="#0F172A" text-anchor="middle">MySQL 8.4.13.1</text>
+<text x="340.0" y="558" font-family="Microsoft YaHei" font-size="19" font-weight="normal" fill="#64748B" text-anchor="middle">db_campus_activity</text>
+<rect x="555" y="480" width="295" height="120" rx="16" fill="#F0FDF9" stroke="#8EDFCB" stroke-width="2"/>
+<text x="702.5" y="523" font-family="Microsoft YaHei" font-size="23" font-weight="bold" fill="#0F172A" text-anchor="middle">uploads/</text>
+<text x="702.5" y="558" font-family="Microsoft YaHei" font-size="18" font-weight="normal" fill="#64748B" text-anchor="middle">covers / avatars</text>
+<text x="500" y="700" font-family="Microsoft YaHei" font-size="21" font-weight="normal" fill="#64748B" text-anchor="middle">需准备：JDK 21 + MySQL 8.4</text>
+<text x="500" y="738" font-family="Microsoft YaHei" font-size="21" font-weight="normal" fill="#64748B" text-anchor="middle">启动脚本：scripts/start-demo.cmd</text>
+<text x="500" y="776" font-family="Microsoft YaHei" font-size="21" font-weight="normal" fill="#64748B" text-anchor="middle">接口文档：/doc.html</text>
+<rect x="1040" y="28" width="920" height="780" rx="24" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="2"/>
+<text x="1500" y="76" font-family="Microsoft YaHei" font-size="28" font-weight="bold" fill="#4F46E5" text-anchor="middle">Docker Compose（容器部署）</text>
+<rect x="1150" y="120" width="700" height="70" rx="16" fill="#F5F3FF" stroke="#A5B4FC" stroke-width="2"/>
+<text x="1500.0" y="163" font-family="Microsoft YaHei" font-size="24" font-weight="bold" fill="#0F172A" text-anchor="middle">浏览器 http://localhost:8088</text>
+<line x1="1500" y1="190" x2="1500" y2="225" stroke="#94A3B8" stroke-width="4" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="1530" y="214" font-family="Microsoft YaHei" font-size="19" font-weight="normal" fill="#64748B" text-anchor="start">HTTP</text>
+<rect x="1150" y="235" width="700" height="120" rx="16" fill="#FFFFFF" stroke="#B8A7F7" stroke-width="2"/>
+<text x="1500.0" y="275" font-family="Microsoft YaHei" font-size="23" font-weight="bold" fill="#0F172A" text-anchor="middle">Nginx :80（frontend 容器）</text>
+<text x="1500.0" y="315" font-family="Microsoft YaHei" font-size="19" font-weight="normal" fill="#64748B" text-anchor="middle">Vue dist；/api、/uploads 反向代理</text>
+<line x1="1500" y1="355" x2="1500" y2="400" stroke="#94A3B8" stroke-width="4" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="1530" y="382" font-family="Microsoft YaHei" font-size="18" font-weight="normal" fill="#64748B" text-anchor="start">proxy_pass</text>
+<rect x="1150" y="410" width="700" height="130" rx="16" fill="#F7F4FF" stroke="#B8A7F7" stroke-width="2"/>
+<text x="1500.0" y="452" font-family="Microsoft YaHei" font-size="23" font-weight="bold" fill="#0F172A" text-anchor="middle">Spring Boot :8080（backend 容器）</text>
+<text x="1500.0" y="494" font-family="Microsoft YaHei" font-size="19" font-weight="normal" fill="#64748B" text-anchor="middle">JWT / 业务服务 / MyBatis-Plus / 文件存储接口</text>
+<line x1="1340" y1="540" x2="1340" y2="600" stroke="#94A3B8" stroke-width="4" stroke-linecap="round" marker-end="url(#arrow)"/>
+<line x1="1650" y1="540" x2="1650" y2="600" stroke="#94A3B8" stroke-width="4" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="1360" y="578" font-family="Microsoft YaHei" font-size="18" font-weight="normal" fill="#64748B" text-anchor="start">JDBC</text>
+<text x="1670" y="578" font-family="Microsoft YaHei" font-size="18" font-weight="normal" fill="#64748B" text-anchor="start">文件读写</text>
+<rect x="1160" y="610" width="370" height="120" rx="16" fill="#F0FDF9" stroke="#8EDFCB" stroke-width="2"/>
+<text x="1345.0" y="653" font-family="Microsoft YaHei" font-size="23" font-weight="bold" fill="#0F172A" text-anchor="middle">mysql 容器</text>
+<text x="1345.0" y="688" font-family="Microsoft YaHei" font-size="18" font-weight="normal" fill="#64748B" text-anchor="middle">MySQL 8.4 / mysql_data 卷</text>
+<rect x="1565" y="610" width="285" height="120" rx="16" fill="#F0FDF9" stroke="#8EDFCB" stroke-width="2"/>
+<text x="1707.5" y="653" font-family="Microsoft YaHei" font-size="23" font-weight="bold" fill="#0F172A" text-anchor="middle">upload_data 卷</text>
+<text x="1707.5" y="688" font-family="Microsoft YaHei" font-size="18" font-weight="normal" fill="#64748B" text-anchor="middle">/app/uploads</text>
+<text x="1500" y="780" font-family="Microsoft YaHei" font-size="20" font-weight="normal" fill="#64748B" text-anchor="middle">端口映射：frontend 8088:80；backend 8090:8080</text>
+</svg>

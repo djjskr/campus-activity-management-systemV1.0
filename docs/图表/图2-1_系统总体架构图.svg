@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1420" viewBox="0 0 2000 1420">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="2000" height="1420" fill="#FFFFFF"/>
+
+<rect x="620" y="24" width="760" height="70" rx="16" fill="#F5F3FF" stroke="#A5B4FC" stroke-width="2"/>
+<text x="1000.0" y="67" font-family="Microsoft YaHei" font-size="26" font-weight="bold" fill="#0F172A" text-anchor="middle">浏览器（Chrome / Edge / Firefox）</text>
+<line x1="1000" y1="94" x2="1000" y2="132" stroke="#94A3B8" stroke-width="4" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="80" y="140" width="1840" height="230" rx="24" fill="#F4F6FF" stroke="#A5B4FC" stroke-width="2"/>
+<text x="115" y="182" font-family="Microsoft YaHei" font-size="27" font-weight="bold" fill="#4F46E5" text-anchor="start">表现层 · Vue 3.5.48 + Vite 8.4.5 单页应用</text>
+<rect x="120" y="215" width="320" height="120" rx="16" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="2"/>
+<text x="280.0" y="262" font-family="Microsoft YaHei" font-size="25" font-weight="bold" fill="#0F172A" text-anchor="middle">Vue Router</text>
+<text x="280.0" y="298" font-family="Microsoft YaHei" font-size="20" font-weight="normal" fill="#64748B" text-anchor="middle">路由与角色守卫</text>
+<rect x="467" y="215" width="320" height="120" rx="16" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="2"/>
+<text x="627.0" y="262" font-family="Microsoft YaHei" font-size="25" font-weight="bold" fill="#0F172A" text-anchor="middle">Pinia</text>
+<text x="627.0" y="298" font-family="Microsoft YaHei" font-size="20" font-weight="normal" fill="#64748B" text-anchor="middle">用户 / 报名状态</text>
+<rect x="814" y="215" width="320" height="120" rx="16" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="2"/>
+<text x="974.0" y="262" font-family="Microsoft YaHei" font-size="25" font-weight="bold" fill="#0F172A" text-anchor="middle">Element Plus</text>
+<text x="974.0" y="298" font-family="Microsoft YaHei" font-size="20" font-weight="normal" fill="#64748B" text-anchor="middle">组件与表单</text>
+<rect x="1161" y="215" width="320" height="120" rx="16" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="2"/>
+<text x="1321.0" y="262" font-family="Microsoft YaHei" font-size="25" font-weight="bold" fill="#0F172A" text-anchor="middle">Axios</text>
+<text x="1321.0" y="298" font-family="Microsoft YaHei" font-size="20" font-weight="normal" fill="#64748B" text-anchor="middle">请求拦截与 Token</text>
+<rect x="1508" y="215" width="320" height="120" rx="16" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="2"/>
+<text x="1668.0" y="262" font-family="Microsoft YaHei" font-size="25" font-weight="bold" fill="#0F172A" text-anchor="middle">ECharts</text>
+<text x="1668.0" y="298" font-family="Microsoft YaHei" font-size="20" font-weight="normal" fill="#64748B" text-anchor="middle">统计图表</text>
+<line x1="1000" y1="370" x2="1000" y2="418" stroke="#94A3B8" stroke-width="4" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="1034" y="402" font-family="Microsoft YaHei" font-size="19" font-weight="normal" fill="#64748B" text-anchor="start">HTTPS / JSON · Bearer Token</text>
+<rect x="80" y="425" width="1840" height="600" rx="24" fill="#F7F4FF" stroke="#B8A7F7" stroke-width="2"/>
+<text x="115" y="468" font-family="Microsoft YaHei" font-size="27" font-weight="bold" fill="#5B21B6" text-anchor="start">应用层 · Spring Boot 4.0.11 / JDK 21 / Spring Security 7</text>
+<rect x="120" y="490" width="520" height="118" rx="16" fill="#FFFFFF" stroke="#D8CCFC" stroke-width="2"/>
+<text x="380.0" y="530" font-family="Microsoft YaHei" font-size="24" font-weight="bold" fill="#0F172A" text-anchor="middle">Controller 层（8 个）</text>
+<text x="380.0" y="567" font-family="Microsoft YaHei" font-size="18" font-weight="normal" fill="#64748B" text-anchor="middle">Auth · Activity · Registration · Checkin</text>
+<text x="380.0" y="594" font-family="Microsoft YaHei" font-size="18" font-weight="normal" fill="#64748B" text-anchor="middle">Notification · Statistics · Admin · Profile</text>
+<rect x="700" y="490" width="520" height="118" rx="16" fill="#FFFFFF" stroke="#D8CCFC" stroke-width="2"/>
+<text x="960.0" y="530" font-family="Microsoft YaHei" font-size="24" font-weight="bold" fill="#0F172A" text-anchor="middle">安全与请求处理</text>
+<text x="960.0" y="567" font-family="Microsoft YaHei" font-size="18" font-weight="normal" fill="#64748B" text-anchor="middle">JWT Filter · BCrypt · @PreAuthorize</text>
+<text x="960.0" y="594" font-family="Microsoft YaHei" font-size="18" font-weight="normal" fill="#64748B" text-anchor="middle">@Validated · CORS · 全局异常处理</text>
+<rect x="1280" y="490" width="600" height="118" rx="16" fill="#FFFFFF" stroke="#D8CCFC" stroke-width="2"/>
+<text x="1580.0" y="530" font-family="Microsoft YaHei" font-size="24" font-weight="bold" fill="#0F172A" text-anchor="middle">公共支撑与横切能力</text>
+<text x="1580.0" y="567" font-family="Microsoft YaHei" font-size="18" font-weight="normal" fill="#64748B" text-anchor="middle">Result / PageResult / Knife4j</text>
+<text x="1580.0" y="594" font-family="Microsoft YaHei" font-size="18" font-weight="normal" fill="#64748B" text-anchor="middle">AuditLog AOP · ScheduledJobs · FileStorage</text>
+<text x="115" y="642" font-family="Microsoft YaHei" font-size="22" font-weight="bold" fill="#6D5AE6" text-anchor="start">业务服务层</text>
+<rect x="110" y="658" width="205" height="86" rx="13" fill="#FFFFFF" stroke="#B8A7F7" stroke-width="2"/>
+<text x="212.5" y="710" font-family="Microsoft YaHei" font-size="22" font-weight="bold" fill="#3B3265" text-anchor="middle">认证/个人</text>
+<rect x="333" y="658" width="205" height="86" rx="13" fill="#FFFFFF" stroke="#B8A7F7" stroke-width="2"/>
+<text x="435.5" y="710" font-family="Microsoft YaHei" font-size="22" font-weight="bold" fill="#3B3265" text-anchor="middle">活动管理</text>
+<rect x="556" y="658" width="205" height="86" rx="13" fill="#FFFFFF" stroke="#B8A7F7" stroke-width="2"/>
+<text x="658.5" y="710" font-family="Microsoft YaHei" font-size="22" font-weight="bold" fill="#3B3265" text-anchor="middle">报名管理</text>
+<rect x="779" y="658" width="205" height="86" rx="13" fill="#FFFFFF" stroke="#B8A7F7" stroke-width="2"/>
+<text x="881.5" y="710" font-family="Microsoft YaHei" font-size="22" font-weight="bold" fill="#3B3265" text-anchor="middle">签到管理</text>
+<rect x="1002" y="658" width="205" height="86" rx="13" fill="#FFFFFF" stroke="#B8A7F7" stroke-width="2"/>
+<text x="1104.5" y="710" font-family="Microsoft YaHei" font-size="22" font-weight="bold" fill="#3B3265" text-anchor="middle">通知公告</text>
+<rect x="1225" y="658" width="205" height="86" rx="13" fill="#FFFFFF" stroke="#B8A7F7" stroke-width="2"/>
+<text x="1327.5" y="710" font-family="Microsoft YaHei" font-size="22" font-weight="bold" fill="#3B3265" text-anchor="middle">统计分析</text>
+<rect x="1448" y="658" width="205" height="86" rx="13" fill="#FFFFFF" stroke="#B8A7F7" stroke-width="2"/>
+<text x="1550.5" y="710" font-family="Microsoft YaHei" font-size="22" font-weight="bold" fill="#3B3265" text-anchor="middle">后台管理</text>
+<rect x="1671" y="658" width="205" height="86" rx="13" fill="#FFFFFF" stroke="#B8A7F7" stroke-width="2"/>
+<text x="1773.5" y="710" font-family="Microsoft YaHei" font-size="22" font-weight="bold" fill="#3B3265" text-anchor="middle">文件存储</text>
+<text x="115" y="793" font-family="Microsoft YaHei" font-size="22" font-weight="bold" fill="#6D5AE6" text-anchor="start">数据访问与导出</text>
+<rect x="120" y="810" width="1040" height="84" rx="16" fill="#FFFFFF" stroke="#D8CCFC" stroke-width="2"/>
+<text x="640.0" y="842" font-family="Microsoft YaHei" font-size="23" font-weight="bold" fill="#0F172A" text-anchor="middle">MyBatis-Plus Mapper + Mapper XML</text>
+<text x="640.0" y="872" font-family="Microsoft YaHei" font-size="18" font-weight="normal" fill="#64748B" text-anchor="middle">10 个实体 Mapper · StatisticsMapper.xml · 分页插件</text>
+<rect x="1180" y="810" width="700" height="84" rx="16" fill="#FFFFFF" stroke="#D8CCFC" stroke-width="2"/>
+<text x="1530.0" y="842" font-family="Microsoft YaHei" font-size="23" font-weight="bold" fill="#0F172A" text-anchor="middle">FileStorageService / QRCodeUtil</text>
+<text x="1530.0" y="872" font-family="Microsoft YaHei" font-size="18" font-weight="normal" fill="#64748B" text-anchor="middle">封面与头像存储 · UUID 签到码与二维码</text>
+<text x="1000" y="948" font-family="Microsoft YaHei" font-size="21" font-weight="bold" fill="#7C6BD8" text-anchor="middle">JDK 21：Record DTO/VO · spring.threads.virtual.enabled=true</text>
+<line x1="1000" y1="1025" x2="1000" y2="1070" stroke="#94A3B8" stroke-width="4" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="1034" y="1055" font-family="Microsoft YaHei" font-size="19" font-weight="normal" fill="#64748B" text-anchor="start">JDBC / 文件访问</text>
+<rect x="80" y="1075" width="1840" height="250" rx="24" fill="#F0FDF9" stroke="#8EDFCB" stroke-width="2"/>
+<text x="115" y="1118" font-family="Microsoft YaHei" font-size="27" font-weight="bold" fill="#047857" text-anchor="start">数据层 · MySQL 8.4.13.1 / InnoDB / utf8mb4</text>
+<rect x="120" y="1140" width="1100" height="135" rx="16" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="2"/>
+<text x="670.0" y="1190" font-family="Microsoft YaHei" font-size="25" font-weight="bold" fill="#0F172A" text-anchor="middle">业务数据库 db_campus_activity</text>
+<text x="670.0" y="1228" font-family="Microsoft YaHei" font-size="20" font-weight="normal" fill="#64748B" text-anchor="middle">10 张业务表 · 唯一索引 / 普通索引 / 外键约束 · 事务与行锁</text>
+<rect x="1260" y="1140" width="620" height="135" rx="16" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="2"/>
+<text x="1570.0" y="1183" font-family="Microsoft YaHei" font-size="25" font-weight="bold" fill="#0F172A" text-anchor="middle">本地文件与日志</text>
+<text x="1570.0" y="1218" font-family="Microsoft YaHei" font-size="19" font-weight="normal" fill="#64748B" text-anchor="middle">uploads/covers · uploads/avatars</text>
+<text x="1570.0" y="1245" font-family="Microsoft YaHei" font-size="19" font-weight="normal" fill="#64748B" text-anchor="middle">操作日志写入 operation_log</text>
+<text x="1000" y="1348" font-family="Microsoft YaHei" font-size="19" font-weight="normal" fill="#64748B" text-anchor="middle">部署：开发态 Vite 代理后端；交付态前端构建产物内置 jar（单端口）或 Docker Compose（见图 2-2）</text>
+</svg>
