@@ -1,0 +1,17 @@
+# Java / Maven build output
+campus-activity-backend/target/
+# Node.js dependencies and build output
+campus-activity-frontend/node_modules/
+campus-activity-frontend/dist/
+# Runtime uploads (web server writes user files here)
+campus-activity-backend/uploads/*
+!campus-activity-backend/uploads/.gitkeep
+!campus-activity-backend/uploads/covers/
+!campus-activity-backend/uploads/covers/.gitkeep
+!campus-activity-backend/uploads/avatars/
+!campus-activity-backend/uploads/avatars/.gitkeep
+# IDE / local files
+.idea/
+.vscode/
+*.iml
+*.log
