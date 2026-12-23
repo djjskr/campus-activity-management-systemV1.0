@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "https://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.example.campusactivity.mapper.StatisticsMapper">
+
+    <sql id="activityScope">
+        <if test="q.organizerId != null">
+            AND a.organizer_id = #{q.organizerId}
+        </if>
+        <if test="q.categoryId != null">
+            AND a.category_id = #{q.categoryId}
+        </if>
+        <if test="q.startDate != null">
+            AND a.start_time &gt;= #{q.startDate}
+        </if>
+        <if test="q.endDate != null">
+            AND a.start_time &lt; DATE_ADD(#{q.endDate}, INTERVAL 1 DAY)
+        </if>
+    </sql>
+
+    <select id="selectOverview" resultType="java.util.LinkedHashMap">
+        SELECT
+            COUNT(DISTINCT a.id) AS totalActivities,
+            COALESCE(SUM(CASE WHEN r.status = 'APPROVED' THEN 1 ELSE 0 END), 0) AS registeredCount,
+            COALESCE(SUM(CASE WHEN r.status = 'APPROVED' AND c.status = 'CHECKED_IN' THEN 1 ELSE 0 END), 0) AS checkedInCount,
+            COALESCE(SUM(CASE WHEN r.status = 'APPROVED' AND c.status = 'ABSENT' THEN 1 ELSE 0 END), 0) AS absentCount,
+            COALESCE(SUM(CASE WHEN r.status = 'PENDING' THEN 1 ELSE 0 END), 0) AS pendingCount
+        FROM activity a
+        LEFT JOIN activity_registration r ON r.activity_id = a.id
+        LEFT JOIN activity_checkin c ON c.registration_id = r.id
+        WHERE a.status &lt;&gt; 'CANCELED'
+        <include refid="activityScope"/>
+    </select>
+
+    <select id="selectMonthly" resultType="java.util.LinkedHashMap">
+        SELECT
+            DATE_FORMAT(a.start_time, '%Y-%m') AS month,
+            COUNT(DISTINCT a.id) AS activityCount,
+            COALESCE(SUM(CASE WHEN r.status = 'APPROVED' THEN 1 ELSE 0 END), 0) AS registeredCount,
+            COALESCE(SUM(CASE WHEN r.status = 'APPROVED' AND c.status = 'CHECKED_IN' THEN 1 ELSE 0 END), 0) AS checkedInCount
+        FROM activity a
+        LEFT JOIN activity_registration r ON r.activity_id = a.id
+        LEFT JOIN activity_checkin c ON c.registration_id = r.id
+        WHERE a.status &lt;&gt; 'CANCELED'
+        <include refid="activityScope"/>
+        GROUP BY DATE_FORMAT(a.start_time, '%Y-%m')
+        ORDER BY month
+    </select>
+
+    <select id="selectCategoryStats" resultType="java.util.LinkedHashMap">
+        SELECT
+            cat.id AS categoryId,
+            cat.name AS categoryName,
+            COUNT(DISTINCT a.id) AS activityCount,
+            COALESCE(SUM(CASE WHEN r.status = 'APPROVED' THEN 1 ELSE 0 END), 0) AS registeredCount,
+            COALESCE(SUM(CASE WHEN r.status = 'APPROVED' AND c.status = 'CHECKED_IN' THEN 1 ELSE 0 END), 0) AS checkedInCount
+        FROM activity_category cat
+        LEFT JOIN activity a ON a.category_id = cat.id AND a.status &lt;&gt; 'CANCELED'
+        LEFT JOIN activity_registration r ON r.activity_id = a.id
+        LEFT JOIN activity_checkin c ON c.registration_id = r.id
+        WHERE 1 = 1
+        <include refid="activityScope"/>
+        GROUP BY cat.id, cat.name, cat.sort_order
+        ORDER BY cat.sort_order, cat.id
+    </select>
+
+    <select id="selectHot" resultType="java.util.LinkedHashMap">
+        SELECT
+            a.id AS activityId,
+            a.title AS title,
+            a.capacity AS capacity,
+            COALESCE(SUM(CASE WHEN r.status = 'APPROVED' THEN 1 ELSE 0 END), 0) AS registeredCount,
+            COALESCE(SUM(CASE WHEN r.status = 'APPROVED' AND c.status = 'CHECKED_IN' THEN 1 ELSE 0 END), 0) AS checkedInCount
+        FROM activity a
+        LEFT JOIN activity_registration r ON r.activity_id = a.id
+        LEFT JOIN activity_checkin c ON c.registration_id = r.id
+        WHERE a.status &lt;&gt; 'CANCELED'
+        <include refid="activityScope"/>
+        GROUP BY a.id, a.title, a.capacity, a.start_time
+        HAVING COALESCE(SUM(CASE WHEN r.status = 'APPROVED' THEN 1 ELSE 0 END), 0) &gt; 0
+        ORDER BY registeredCount DESC, a.start_time DESC
+        LIMIT 8
+    </select>
+
+    <select id="selectStatusStats" resultType="java.util.LinkedHashMap">
+        SELECT r.status AS status, COUNT(*) AS `count`
+        FROM activity_registration r
+        INNER JOIN activity a ON a.id = r.activity_id
+        WHERE a.status &lt;&gt; 'CANCELED'
+        <include refid="activityScope"/>
+        GROUP BY r.status
+    </select>
+</mapper>

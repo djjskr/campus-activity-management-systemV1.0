@@ -1,0 +1,59 @@
+server:
+  port: ${SERVER_PORT:8090}
+  servlet:
+    encoding:
+      charset: UTF-8
+      force: true
+
+spring:
+  application:
+    name: campus-activity-system
+  threads:
+    virtual:
+      enabled: true
+  datasource:
+    url: ${DB_URL:jdbc:mysql://127.0.0.1:3306/db_campus_activity?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&useSSL=false&allowPublicKeyRetrieval=true}
+    username: ${DB_USERNAME:campus_app}
+    password: ${DB_PASSWORD:CampusApp@2026}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  servlet:
+    multipart:
+      max-file-size: 6MB
+      max-request-size: 20MB
+  sql:
+    init:
+      mode: never
+
+mybatis-plus:
+  mapper-locations: classpath*:/mapper/**/*.xml
+  type-aliases-package: com.example.campusactivity.entity
+  configuration:
+    map-underscore-to-camel-case: true
+  global-config:
+    banner: false
+    db-config:
+      id-type: auto
+
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+  default-flat-param-object: true
+
+knife4j:
+  enable: true
+  production: false
+
+app:
+  jwt:
+    secret: ${JWT_SECRET:campus-activity-system-v1-jwt-secret-2026-12-23-change-in-production}
+    expire-minutes: ${JWT_EXPIRE_MINUTES:1440}
+  upload-dir: ${APP_UPLOAD_DIR:uploads}
+  frontend-base-url: ${APP_FRONTEND_URL:http://localhost:8090}
+
+logging:
+  level:
+    com.example.campusactivity: INFO
+    org.springframework.security: WARN
+    com.baomidou.mybatisplus: WARN
